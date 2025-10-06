@@ -1,0 +1,123 @@
+<html>
+<head>
+    <title>Webpage with Requirements</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <nav>
+            <a href="#" class="logo"><img src="logo.png" alt="Logo"></a>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#subscription">subscriptions</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Welcome to our site</h1>
+            <p>This is a hero section with a scrollable background image.</p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features">
+        <h2>Features</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>Basic Plan</th>
+                    <th>Pro Plan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Feature A</td>
+                    <td><span class="check">&#10004;</span></td>
+                    <td><span class="check">&#10004;</span></td>
+                </tr>
+                <tr>
+                    <td>Feature B</td>
+                    <td><span class="cross">&#10008;</span></td>
+                    <td><span class="check">&#10004;</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="features">
+        <h2>subscriptions</h2>
+        <ul>
+            <h3>Basic Plan</h3>
+            <li>$9.99/month</li>
+            <li>5GB Storage</li>
+            <li>1 User</li>
+        </ul>
+        <ol>
+            <h3>Pro Plan</h3>
+            <li>$19.99/month</li>
+            <li>50GB Storage</li>
+            <li>5 Users</li>
+        </ol>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form action="#" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <lable for="emali">email:</lable>
+            <input type="text" id="emai" name="email" required><br><br>
+
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea><br><br>
+
+            <lable for="instagram">instagram:</lable>
+            <select id="instafram" name="instagram">
+                <option value="followpage">followpage</option>
+            </select><br><br>
+
+            <label for="subject">Subject:</label>
+            <select id="subject" name="subject">
+                <option value="general">feedback</option>
+                <option value="support">Support</option>
+            
+            </select><br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Multimedia Section -->
+    <section id="multimedia">
+        <h2>Multimedia</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+        <audio controls>
+            <source src="audio.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        <video width="320" height="240" controls>
+            <source src="video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        
+</video>
+    </section>
+
+    <!-- Semantic Inline Tags -->
+    <p>This is a youtube video <span style="color: blue;">some text</span>. This text is <em>emphasized</em> and this one is <strong>strong</strong>.
+    <br>
+    This is a new line. <hr> This is a horizontal rule.</p>
+
+</body>
+</html>
